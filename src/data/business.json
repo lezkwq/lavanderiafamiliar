@@ -1,42 +1,72 @@
 {
-  "name": "Lavanderia Pioneira",
-  "telephone": "+554732415217",
-  "telephoneDisplay": "(47) 3241-5217",
-  "whatsappTelephoneDisplay": "(47) 98426-0159",
-  "whatsapp": "https://wa.me/5547984260159",
-  "instagramHandle": "@lavanderiapioneira",
-  "instagram": "https://www.instagram.com/lavanderiapioneira/",
-  "maps": "https://www.google.com/maps/search/?api=1&query=Lavanderia%20Pioneira%2C%20Rua%20Egon%20M%C3%BCler%2C%2083%2C%20Ressacada%2C%20Itaja%C3%AD%2C%20SC",
-  "directions": "https://www.google.com/maps/dir/?api=1&destination=Lavanderia%20Pioneira%2C%20Rua%20Egon%20M%C3%BCler%2C%2083%2C%20Ressacada%2C%20Itaja%C3%AD%2C%20SC",
-  "founded": 2008,
-  "rating": 4.9,
-  "reviewCount": 76,
+  "name": "Lavanderia Familiar",
+  "mapsName": "Lavanderia Familiar Jaraguá",
+  "telephone": "+5547989066258",
+  "telephoneDisplay": "(47) 98906-6258",
+  "whatsappTelephoneDisplay": "(47) 98906-6258",
+  "whatsapp": "https://wa.me/5547989066258",
+  "instagramHandle": "@lavanderiafamiliar.jaragua",
+  "instagram": "https://www.instagram.com/lavanderiafamiliar.jaragua/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Lavanderia%20Familiar%20Jaragu%C3%A1%2C%20Rua%20Jo%C3%A3o%20Janu%C3%A1rio%20Ayroso%2C%201760%2C%20Jaragu%C3%A1%20do%20Sul%2C%20SC",
+  "directions": "https://www.google.com/maps/dir/?api=1&destination=Lavanderia%20Familiar%20Jaragu%C3%A1%2C%20Rua%20Jo%C3%A3o%20Janu%C3%A1rio%20Ayroso%2C%201760%2C%20Jaragu%C3%A1%20do%20Sul%2C%20SC",
+  "experienceYears": 17,
+  "rating": 5,
+  "reviewCount": 272,
+  "collectionDays": "terças e sextas",
   "address": {
-    "streetAddress": "Rua Egon Müler, 83",
-    "neighborhood": "Ressacada",
-    "addressLocality": "Itajaí",
+    "streetAddress": "Rua João Januário Ayroso, 1760",
+    "neighborhood": "Jaraguá Esquerdo",
+    "addressLocality": "Jaraguá do Sul",
     "addressRegion": "SC",
-    "postalCode": "88307-322",
+    "postalCode": "89253-295",
     "addressCountry": "BR"
   },
   "services": [
     "Tapetes",
-    "Sofás, poltronas, cadeiras e puffs",
-    "Colchões",
-    "Cortinas e persianas",
-    "Edredons e enxovais",
-    "Uniformes esportivos e operacionais",
-    "Hotelaria",
-    "Capas de elevador"
+    "Edredons e cobertores",
+    "Cortinas",
+    "Roupas em geral"
   ],
   "openingHours": [
     {
-      "days": "De segunda a quinta",
-      "hours": "8h às 12h e 13h15 às 18h"
+      "days": "Segunda a sexta",
+      "hours": "8h30 às 18h30"
     },
     {
-      "days": "Sexta",
-      "hours": "8h às 12h e 13h15 às 17h"
+      "days": "Sábado",
+      "hours": "8h às 12h"
+    },
+    {
+      "days": "Domingo",
+      "hours": "Fechado"
     }
-  ]
+  ],
+  "openingHoursConfirmed": false,
+  "messages": {
+    "quote": "Olá! Conheci a Lavanderia Familiar pelo site e gostaria de solicitar um orçamento.",
+    "collection": "Olá! Gostaria de saber como funciona a coleta de peças da Lavanderia Familiar."
+  },
+  "reviews": [
+    {
+      "name": "Airton Charles Cristofolini",
+      "text": "Fiquei muito satisfeito, valeu a pena. Meu tapete estava amarelado e tinha algumas manchas. Voltou parecendo novo, não tem mais aspecto amarelado, sem manchas e está até fofinho de novo!"
+    },
+    {
+      "name": "Cristiana Amaro",
+      "text": "Gostei muito do atendimento tanto pelo WhatsApp quanto pelo rapaz que veio buscar os meus cobertores um preço bem acessível. os meus cobertores já faziam tempo que não eram lavados então agora voltou com o cheirinho muito gostoso bem macio não tenho que reclamar só recomendo."
+    },
+    {
+      "name": "Jenifer Pacher Oliveira",
+      "text": "Adoramos o resultado! Ficou tudo bem limpinho e muito cheiroso. Dá para perceber o cuidado com o serviço. Muito obrigada pelo capricho! ❤️"
+    }
+  ],
+  "confirmedOpeningDays": [
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday",
+    "Saturday",
+    "Sunday"
+  ],
+  "openingHoursSource": "Briefing e captura fornecidos pelo cliente; segunda-feira apenas no briefing."
 }

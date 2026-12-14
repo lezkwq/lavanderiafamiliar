@@ -1,22 +1,21 @@
 {
-  "name": "Lavanderia Pioneira",
-  "short_name": "Pioneira",
+  "name": "Lavanderia Familiar Jaraguá",
+  "short_name": "Familiar",
   "lang": "pt-BR",
+  "start_url": "/",
   "display": "browser",
-  "theme_color": "#103D88",
-  "background_color": "#01327e",
+  "background_color": "#ffffff",
+  "theme_color": "#075ca8",
   "icons": [
     {
-      "src": "/icons/pioneira-192.png",
+      "src": "/icons/familiar-192.png",
       "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
+      "type": "image/png"
     },
     {
-      "src": "/icons/pioneira-512.png",
+      "src": "/icons/familiar-512.png",
       "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
+      "type": "image/png"
     }
   ]
 }
