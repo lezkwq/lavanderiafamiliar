@@ -1564,3 +1564,13 @@ a:hover {
     display: none;
   }
 }
+
+@media (max-width: 767px) {
+  .mobile-whatsapp {
+    bottom: max(14px, env(safe-area-inset-bottom));
+    transform: none;
+  }
+  .mobile-whatsapp[data-visible="true"] {
+    visibility: visible;
+  }
+}

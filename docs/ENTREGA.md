@@ -22,7 +22,7 @@ Reconstrução editorial: título e nota 5,0 com 272 avaliações, relato comple
 
 ## Mobile e acessibilidade
 
-Composições específicas para celular, tamanhos fluidos, menu com foco inicial, Escape, ciclo de Tab e retorno ao botão, navegação por âncoras, link para pular conteúdo, estados de foco e áreas de toque. O atalho de WhatsApp fica oculto na hero e procura um espaço sem texto ou outros controles após a rolagem. Não há setas visíveis. A preferência por menos movimento elimina o vídeo e mantém o poster.
+Composições específicas para celular, tamanhos fluidos, menu com foco inicial, Escape, ciclo de Tab e retorno ao botão, navegação por âncoras, link para pular conteúdo, estados de foco e áreas de toque. O atalho de WhatsApp fica oculto na hero e permanece no canto inferior direito após a rolagem, respeitando a área segura do celular. O link abre diretamente na mesma aba, sem depender de pop-up; não há reposicionamento contínuo durante a rolagem. Não há setas visíveis. A preferência por menos movimento elimina o vídeo e mantém o poster.
 
 ## Dados e identidade digital
 

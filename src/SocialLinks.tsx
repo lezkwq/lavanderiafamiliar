@@ -1,6 +1,6 @@
 import business from "./data/business.json";
 import { whatsappLink } from "./data/contact";
-import { useEffect, useRef } from "react";
+import { useEffect, useState } from "react";
 export function WhatsAppIcon() {
   return (
     <svg
@@ -55,73 +55,21 @@ export function FooterSocialLinks() {
   );
 }
 export function FloatingWhatsApp() {
-  const link = useRef<HTMLAnchorElement>(null);
+  const [visible, setVisible] = useState(false);
   useEffect(() => {
-    let frame = 0;
-    const place = () => {
-      frame = 0;
-      const button = link.current;
-      if (!button || innerWidth > 767) return;
-      if (
-        (document.querySelector(".hero")?.getBoundingClientRect().bottom || 0) >
-        0
-      ) {
-        button.style.visibility = "hidden";
-        return;
-      }
-      button.style.transform = "none";
-      const box = button.getBoundingClientRect();
-      const obstacles = [
-        ...document.querySelectorAll(
-          "p,h1,h2,h3,address,figcaption,blockquote,a,button",
-        ),
-      ]
-        .filter((e) => e !== button && !e.contains(button))
-        .map((e) => e.getBoundingClientRect())
-        .filter(
-          (r) =>
-            r.width &&
-            r.height &&
-            r.bottom > 0 &&
-            r.top < innerHeight &&
-            r.left < box.right + 8 &&
-            r.right > box.left - 8,
-        );
-      let lift = -1;
-      for (let candidate = 0; candidate <= 200; candidate += 8) {
-        if (
-          obstacles.every(
-            (r) =>
-              box.bottom - candidate < r.top - 8 ||
-              box.top - candidate > r.bottom + 8,
-          )
-        ) {
-          lift = candidate;
-          break;
-        }
-      }
-      button.style.visibility = lift < 0 ? "hidden" : "visible";
-      button.style.transform = "translateY(-" + Math.max(0, lift) + "px)";
-    };
-    const schedule = () => {
-      if (!frame) frame = requestAnimationFrame(place);
-    };
-    place();
-    window.addEventListener("scroll", schedule, { passive: true });
-    window.addEventListener("resize", schedule);
-    return () => {
-      window.removeEventListener("scroll", schedule);
-      window.removeEventListener("resize", schedule);
-      cancelAnimationFrame(frame);
-    };
+    const hero = document.querySelector(".hero");
+    if (!hero) return;
+    const observer = new IntersectionObserver(([entry]) => {
+      setVisible(!entry.isIntersecting);
+    });
+    observer.observe(hero);
+    return () => observer.disconnect();
   }, []);
   return (
     <a
-      ref={link}
       className="mobile-whatsapp"
+      data-visible={visible}
       href={whatsappLink()}
-      target="_blank"
-      rel="noopener noreferrer"
       aria-label="Falar com a Familiar pelo WhatsApp"
     >
       <WhatsAppIcon />

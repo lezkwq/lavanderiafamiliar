@@ -142,6 +142,19 @@ const report = { widths: [], errors: [], links: 0 };
           "false",
         );
       }
+      if (width < 768) {
+        await page.waitForFunction(() => document.querySelector('.mobile-whatsapp')?.dataset.visible === 'true');
+        const position = () => page.locator('.mobile-whatsapp').evaluate(e => ({
+          bottom: innerHeight - e.getBoundingClientRect().bottom,
+          transform: getComputedStyle(e).transform,
+          visible: getComputedStyle(e).visibility,
+          target: e.getAttribute('target'),
+        }));
+        const before = await position();
+        assert.deepEqual(before, {bottom:14, transform:'none', visible:'visible', target:null});
+        await page.keyboard.press('PageDown');
+        assert.deepEqual(await position(), before, 'WhatsApp button must stay in the same corner while scrolling');
+      }
       if ([390, 1440].includes(width)) {
         await page.evaluate(() => {
           document.activeElement?.blur();
